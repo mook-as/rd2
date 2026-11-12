@@ -1,6 +1,7 @@
 {
   "name": "rancher-desktop",
   "productName": "Rancher Desktop 2",
+  "description": "Rancher Desktop 2",
   "license": "Apache-2.0",
   "version": "2.0.0-alpha.2",
   "author": {
