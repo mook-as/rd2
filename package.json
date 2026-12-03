@@ -34,7 +34,6 @@
     "build": "node scripts/ts-wrapper.js scripts/build.ts",
     "package": "node scripts/ts-wrapper.js scripts/package.ts",
     "sign": "node scripts/ts-wrapper.js scripts/sign.ts",
-    "wix": "node scripts/ts-wrapper.js scripts/wix.ts",
     "test": "yarn lint:nofix && yarn test:unit",
     "test:unit": "yarn test:unit:jest",
     "test:unit:i18n-report": "cd ./src/go/i18n-report/ && go test ./...",
